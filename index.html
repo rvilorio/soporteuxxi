@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paso a Paso Reporte Incidencias UNIVERSITAS XXI - ISFODOSU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --isfodosu-blue: #004684;
+            --isfodosu-gold: #f2a900;
+            --isfodosu-light-blue: #e6edf3;
+        }
+        body {
+            background-color: #f8fafc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .bg-isfodosu-blue { background-color: var(--isfodosu-blue); }
+        .text-isfodosu-blue { color: var(--isfodosu-blue); }
+        .border-isfodosu-gold { border-color: var(--isfodosu-gold); }
+        .bg-isfodosu-gold { background-color: var(--isfodosu-gold); }
+        
+        .step-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--isfodosu-blue);
+        }
+        .step-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .connector {
+            width: 2px;
+            height: 24px;
+            background-color: var(--isfodosu-blue);
+            margin-left: 2rem;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header Actualizado -->
+        <header class="bg-isfodosu-blue text-white p-8 rounded-t-2xl shadow-lg mb-8 relative overflow-hidden">
+            <div class="relative z-10 text-center">
+                <h1 class="text-xl md:text-2xl font-medium mb-2 opacity-90">Instituto Superior de Formación Docente Salomé Ureña (ISFODOSU)</h1>
+                <h2 class="text-xl md:text-2xl font-bold mb-2 text-isfodosu-gold">Paso a paso para reporte de incidencias y soporte técnico</h2>
+                <h3 class="text-lg md:text-xl font-semibold tracking-wide uppercase">Sistema de Gestión Académica (UNIVERSITAS XXI)</h3>
+            </div>
+            <!-- Decorative circle -->
+            <div class="absolute -right-10 -top-10 w-40 h-40 bg-white opacity-10 rounded-full"></div>
+        </header>
+
+        <!-- Objetivo Actualizado -->
+        <p class="text-gray-600 mb-8 text-center italic text-lg">
+            "Con el objetivo de ofrecer el mejor servicio y soporte técnico a nuestros profesores y estudiantes se presenta el siguiente paso a paso:"
+        </p>
+
+        <!-- Step Container -->
+        <div class="space-y-4">
+
+            <!-- STEP 1 -->
+            <div class="step-card bg-white p-6 rounded-xl shadow-sm">
+                <div class="flex items-start gap-4">
+                    <div class="bg-isfodosu-blue text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">1</div>
+                    <div>
+                        <h3 class="font-bold text-isfodosu-blue text-xl">Recepción del Caso</h3>
+                        <p class="text-gray-700 text-lg"><strong>Soporte Técnico del Recinto recoge los casos vía correo, formularios o medios convenientes.</strong></p>
+                        <p class="text-gray-500 text-sm mt-2 border-t pt-2">
+                            El área de soporte técnico del recinto es responsable de recibir las incidencias de los usuarios relacionadas con el sistema académico. Su primera labor es validar que la falta de acceso no se deba a inconvenientes con el correo electrónico; de confirmarse cualquier otra causa, deberá proceder con el escalamiento del caso.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connector"></div>
+
+            <!-- STEP 2 - Verificación Inicial con Sí reincorporado -->
+            <div class="step-card bg-white p-6 rounded-xl shadow-sm">
+                <div class="flex items-start gap-4">
+                    <div class="bg-isfodosu-blue text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
+                    <div>
+                        <h3 class="font-bold text-isfodosu-blue text-xl">Verificación Inicial (Soporte Técnico Recinto)</h3>
+                        <p class="text-gray-700 font-semibold mb-2 text-lg">¿Es un problema del Correo Electrónico?</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3">
+                            <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded">
+                                <span class="font-bold text-red-700 uppercase text-sm block mb-1">Sí</span>
+                                <p class="text-base text-gray-800 mb-1">Soporte técnico del recinto soluciona el caso; en caso de no poder solucionarlo:</p>
+                                <p class="text-base text-gray-800">Remite a <strong>Mesa de Ayuda Rectoría</strong> vía correo adjuntando listado con: <strong>Número de Cédula</strong>, Nombre, Matrícula y <strong>Capturas de pantalla del error</strong>.</p>
+                            </div>
+                            <div class="p-4 bg-green-50 border-l-4 border-green-400 rounded">
+                                <span class="font-bold text-green-700 uppercase text-sm">No (Otras causas)</span>
+                                <p class="text-base text-gray-800">Se remite directamente a <strong>Mesa de Ayuda de la Rectoría</strong> para su gestión correspondiente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connector"></div>
+
+            <!-- STEP 3 -->
+            <div class="step-card bg-white p-6 rounded-xl shadow-sm border-l-isfodosu-gold">
+                <div class="flex items-start gap-4">
+                    <div class="bg-isfodosu-gold text-isfodosu-blue w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">3</div>
+                    <div>
+                        <h3 class="font-bold text-isfodosu-blue text-xl">Gestión Mesa de Ayuda Rectoría</h3>
+                        <p class="text-gray-700 mb-4 text-lg">Mesa de ayuda asigna según el tipo de usuario y problema:</p>
+                        
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                                <i class="fas fa-user-graduate text-blue-500 w-6 text-xl"></i>
+                                <span class="text-base"><strong>Estudiante (Correo):</strong> Asigna a <strong>Louys Genao</strong> (Recursos para el Aprendizaje).</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                                <i class="fas fa-chalkboard-teacher text-green-500 w-6 text-xl"></i>
+                                <span class="text-base"><strong>Profesor (Correo):</strong> Asigna al área correspondiente en <strong>TI</strong>.</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                                <i class="fas fa-id-card text-isfodosu-blue w-6 text-xl"></i>
+                                <span class="text-base"><strong>Cualquier otro caso UXXI:</strong> Asigna a <strong>Rosviannis Barreiro</strong> (Revisión perfil Microsoft 365).</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connector"></div>
+
+            <!-- STEP 4 -->
+            <div class="step-card bg-white p-6 rounded-xl shadow-sm">
+                <div class="flex items-start gap-4">
+                    <div class="bg-isfodosu-blue text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">4</div>
+                    <div>
+                        <h3 class="font-bold text-isfodosu-blue text-xl">Validación de Enlace Académico</h3>
+                        <p class="text-gray-700 italic mb-3 text-lg">Si el perfil M365 está correcto pero persiste el error...</p>
+                        <div class="p-5 bg-isfodosu-light-blue rounded-lg border-2 border-dashed border-isfodosu-blue">
+                            <p class="text-lg text-isfodosu-blue font-medium">
+                                Se escala a <strong>Joseline González</strong> para verificar y proceder con el enlace manual del correo al perfil del estudiante en el Sistema Académico.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connector"></div>
+
+            <!-- STEP 5 -->
+            <div class="step-card bg-red-50 p-6 rounded-xl shadow-sm border-l-red-600">
+                <div class="flex items-start gap-4">
+                    <div class="bg-red-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">5</div>
+                    <div>
+                        <h3 class="font-bold text-red-800 text-xl">Escalamiento Externo</h3>
+                        <p class="text-red-700 text-lg">Si el problema persiste tras todas las validaciones internas:</p>
+                        <p class="font-bold text-red-900 mt-2 text-lg flex items-center gap-2">
+                            <i class="fas fa-external-link-alt"></i> Se escala a la empresa <strong>UNIVERSITAS XXI</strong> en Colombia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connector"></div>
+
+            <!-- FINAL STEP -->
+            <div class="step-card bg-green-600 p-6 rounded-xl shadow-lg border-none text-white">
+                <div class="flex items-start gap-4">
+                    <div class="bg-white text-green-600 w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0 text-xl">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-xl">Cierre del Caso</h3>
+                        <p class="opacity-95 text-lg">Mesa de Ayuda notifica vía correo al remitente inicial (Soporte Técnico del Recinto) informando la solución final y el cierre oficial del ticket.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NOTA AL MARGEN REQUERIDA -->
+            <div class="mt-8 p-6 bg-amber-50 border-2 border-isfodosu-gold rounded-xl shadow-sm">
+                <div class="flex gap-4 items-center">
+                    <i class="fas fa-exclamation-triangle text-isfodosu-gold text-3xl"></i>
+                    <p class="text-gray-800 font-bold text-lg leading-tight">
+                        Nota importante: Bajo ninguna circunstancia los usuarios deben ser remitidos directamente a Tecnología de Rectoría o el Área de Registro de la Rectoría, todo debe hacerse a través de Soporte Técnico del Recinto.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-gray-500 text-base border-t pt-6">
+            <p>© 2024 ISFODOSU | Sistema de Gestión Académica Universitas XXI</p>
+            <p class="mt-2 font-semibold">Excelencia en la formación docente</p>
+        </footer>
+    </div>
+
+</body>
+</html>
